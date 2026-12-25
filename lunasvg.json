@@ -1,0 +1,45 @@
+{
+    "name": "lunasvg",
+    "version": "1.0.0",
+    "description": "SVG drawing decoder (SVG, SVGZ)",
+    "filters": [
+        "lunasvgdec"
+    ],
+    "help": "This filter draws SVG and SVGZ drawings using lunasvg, with substitute fonts.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/lunasvg",
+    "projects": [
+        "gpac",
+        "lunasvg"
+    ],
+    "filter_source": {
+        "lunasvgdec": "dec_lunasvg.c"
+    },
+    "extension": {
+        "svg": "img",
+        "svgz": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "SVG, a W3C recommendation under its royalty-free patent policy",
+        "checked": "2026-12-25"
+    }
+}
